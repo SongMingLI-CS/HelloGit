@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="fastjson2-2.0.51">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/day01-xml-json/lib/fastjson2-2.0.51.jar!/" />
+      <root url="jar://$PROJECT_DIR$/day01-xml-json/lib/hutool-all-5.8.29.jar!/" />
+      <root url="jar://$PROJECT_DIR$/day01-xml-json/lib/hamcrest-core-1.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/day01-xml-json/lib/junit-4.12.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

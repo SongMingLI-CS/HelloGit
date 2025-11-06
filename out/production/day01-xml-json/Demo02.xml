@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<animal>
+    <aa>&lt;&gt;</aa>
+    <![CDATA[
+        5>0 && 4<0
+    ]]>
+    <!--有大量的特殊符号,推荐使用CDATA区
+    -->
+</animal>

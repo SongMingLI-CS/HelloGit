@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/day01-xml-json/day01-xml-json.iml" filepath="$PROJECT_DIR$/day01-xml-json/day01-xml-json.iml" />
+      <module fileurl="file://$PROJECT_DIR$/day02-maven-javase.iml" filepath="$PROJECT_DIR$/day02-maven-javase.iml" />
+      <module fileurl="file://$PROJECT_DIR$/javaee-project.iml" filepath="$PROJECT_DIR$/javaee-project.iml" />
+    </modules>
+  </component>
+</project>

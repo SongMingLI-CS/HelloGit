@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<books xmlns = "http://www.bigdata.com/book"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.bigdata.com/book books.xsd">
+
+    <book id="12">
+        <name>java</name>
+        <author>shenyu</author>
+        <price>100</price>
+
+
+    </book>
+    <book id="13">
+        <name>python</name>
+        <author>shenyu</author>
+        <price>100</price>
+    </book>
+</books>

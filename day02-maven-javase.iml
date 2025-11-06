@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module version="4">
+  <component name="AdditionalModuleElements">
+    <content url="file://$MODULE_DIR$/day02-maven-javase" dumb="true">
+      <sourceFolder url="file://$MODULE_DIR$/day02-maven-javase/src/test/java/edu" type="java-test-resource" />
+      <excludeFolder url="file://$MODULE_DIR$/day02-maven-javase/src/test" />
+    </content>
+  </component>
+</module>

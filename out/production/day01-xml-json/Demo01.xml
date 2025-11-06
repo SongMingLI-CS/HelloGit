@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<students>
+    <student status="已毕业" id="2024301066">
+        <name>沈宇</name>
+        <age>19</age>
+        <gender>man</gender>
+    </student>
+    <student status="未毕业" id="2024301067">
+        <name>神域</name>
+
+        <age>19</age>
+        <gender>woman</gender>
+        </student>
+</students>

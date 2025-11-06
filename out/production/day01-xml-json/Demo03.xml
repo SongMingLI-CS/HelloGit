@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE products SYSTEM "products.dtd">
+<products>
+    <product pid="编号001" color="黑色">
+        <name>联想笔记本</name>
+        <price>13999</price>
+        <brand name="Lenovo"></brand>
+    </product>
+    <product pid="编号002" color="蓝色">
+        <name>华硕笔记本</name>
+        <price>7999</price>
+        <brand name="ASUS"></brand>
+    </product>
+</products>
